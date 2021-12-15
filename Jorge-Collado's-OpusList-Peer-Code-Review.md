@@ -1,5 +1,3 @@
-[Tests on Jorge's OpusList](https://drive.google.com/file/d/1F4g0gvepMrU3JTQNOBbV0tGeTYPIpBo8/view?usp=sharing)
-
 <table>
   <tr>
    <td>Test Case #1
